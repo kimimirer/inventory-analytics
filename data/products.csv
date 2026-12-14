@@ -1,0 +1,21 @@
+product_id,name,category,unit_cost,unit_price,current_stock,lead_time_days,order_cost
+P01,Hiking Boots,Footwear,65.0,149.0,15,12,35
+P02,Trail Running Shoes,Footwear,48.0,119.0,91,20,57
+P03,Winter Boots,Footwear,70.0,159.0,50,10,73
+P04,Rain Jacket,Clothing,40.0,99.0,38,6,37
+P05,Down Jacket,Clothing,90.0,229.0,141,6,55
+P06,Fleece Pullover,Clothing,22.0,59.0,82,18,61
+P07,Merino T-Shirt,Clothing,18.0,49.0,19,15,60
+P08,Hiking Socks,Clothing,4.0,15.0,421,12,39
+P09,Beanie,Accessories,6.0,25.0,21,20,26
+P10,Sunglasses,Accessories,25.0,79.0,89,4,71
+P11,Water Bottle,Accessories,7.0,24.0,105,14,58
+P12,Headlamp,Equipment,15.0,45.0,36,9,64
+P13,Daypack 25L,Equipment,35.0,89.0,33,7,54
+P14,Trekking Poles,Equipment,28.0,69.0,13,20,46
+P15,Ski Gloves,Accessories,20.0,55.0,120,21,39
+P16,Sleeping Bag,Equipment,60.0,139.0,16,18,61
+P17,Tent 2-Person,Equipment,120.0,299.0,12,5,71
+P18,Thermos Flask,Accessories,12.0,35.0,82,16,43
+P19,Energy Bars (Box),Food,8.0,19.0,368,9,26
+P20,First Aid Kit,Equipment,10.0,29.0,7,10,33
